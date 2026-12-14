@@ -5,7 +5,7 @@
 - **名称：** DSH 无障碍工作组（`accessibility-working-group`）
 - **问题与具体产物：** 残障开发者需要能够独立、有效、安全地完成 DSH 的核心任务；DSH 也应帮助所有开发者产出更无障碍的数字内容。工作组维护版本限定的核心修复线、增量式无障碍 companion、可重复测试体系、辅助技术证据矩阵和无障碍创作能力提案。
 - **主持人：** `mattheliu`；主持人负责协调工作和记录决策，不因此获得其他控制者所辖仓库的权限。
-- **参与项目：** `omdsh-dev/dsh-accessibility`、`omdsh-dev/deepseek-harness`、`omdsh-dev/community`；只有在工作代码确实需要独立信任或发布边界后，才加入 testkit、辅助技术实验室或创作工具仓库。
+- **参与项目：** `omdsh-dev/dsh-accessibility`、`omdsh-dev/dsh-accessibility-core`、`omdsh-dev/community`；只有在工作代码确实需要独立信任或发布边界后，才加入 testkit、辅助技术实验室或创作工具仓库。
 - **公开任务和异步入口：** [`omdsh-dev/dsh-accessibility`](https://github.com/omdsh-dev/dsh-accessibility/issues) Issues；上游产品反馈使用 [deepseek-harness Discussion #4546](https://github.com/deepseek-ai/deepseek-harness/discussions/4546)。安全事件、行为准则报告、参与者数据、凭据、私人对话和未脱敏研究记录不得进入公开 Issue。
 - **会议节奏：** 默认异步；活跃工作确有需要时每两周分诊一次；每月发布一次公开状态更新。除非仓库控制者提前委托决策权，会议结论均为提案。
 - **成功指标：** 发布并维护版本化支持矩阵；针对当前上游版本重新审计核心候选；同时运行确定性浏览器门禁和有文档的辅助技术人工场景；收集经过同意和去标识化的真实辅助技术用户证据；默认产品缺陷进入核心修复，不用 DOM 覆盖层掩盖。
