@@ -1,8 +1,8 @@
-# DSH Accessibility Working Group
+# OMDSH Accessibility Working Group
 
 [Chinese](accessibility.zh-CN.md) | English
 
-- **Name:** DSH Accessibility Working Group (`accessibility-working-group`)
+- **Name:** OMDSH Accessibility Working Group (`accessibility-working-group`)
 - **Problem and concrete output:** Disabled developers need to complete DSH's core tasks independently, effectively, and safely. DSH should also help every developer produce more accessible digital content. The group maintains a version-scoped core remediation track, an additive accessibility companion, a repeatable test stack, an assistive-technology evidence matrix, and accessible-authoring proposals.
 - **Facilitator:** `mattheliu`; the facilitator coordinates work and records decisions but does not receive authority over repositories owned by other controllers.
 - **Participating projects:** `omdsh-dev/dsh-accessibility`, `omdsh-dev/dsh-accessibility-core`, `omdsh-dev/community`, and later testkit, AT-lab, or authoring repositories only after working code requires a separate trust or release boundary.

@@ -1,8 +1,8 @@
-# DSH 无障碍工作组
+# OMDSH 无障碍工作组
 
 简体中文 | [English](accessibility.md)
 
-- **名称：** DSH 无障碍工作组（`accessibility-working-group`）
+- **名称：** OMDSH 无障碍工作组（`accessibility-working-group`）
 - **问题与具体产物：** 残障开发者需要能够独立、有效、安全地完成 DSH 的核心任务；DSH 也应帮助所有开发者产出更无障碍的数字内容。工作组维护版本限定的核心修复线、增量式无障碍 companion、可重复测试体系、辅助技术证据矩阵和无障碍创作能力提案。
 - **主持人：** `mattheliu`；主持人负责协调工作和记录决策，不因此获得其他控制者所辖仓库的权限。
 - **参与项目：** `omdsh-dev/dsh-accessibility`、`omdsh-dev/dsh-accessibility-core`、`omdsh-dev/community`；只有在工作代码确实需要独立信任或发布边界后，才加入 testkit、辅助技术实验室或创作工具仓库。

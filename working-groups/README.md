@@ -12,4 +12,4 @@ Use [`charter-template.md`](charter-template.md). A group cannot grant repositor
 
 ## Active trials
 
-- [DSH Accessibility Working Group](accessibility.md) — starts 2026-08-29; initial review 2026-09-28.
+- [OMDSH Accessibility Working Group](accessibility.md) — starts 2026-08-29; initial review 2026-09-28.
